@@ -23,9 +23,9 @@
 
 ## About Me
 
-Hi, I’m Patience Njoki Ndungu, a passionate frontend developer and tech enthusiast with a growing interest in software engineering and AI-driven solutions. I enjoy creating clean, user-friendly [...]
+Hi, I’m Patience Njoki Ndungu, a passionate frontend developer and tech enthusiast with a growing interest in software engineering and AI-driven solutions. I enjoy creating clean, user-friendly software.
 
-I’m currently pursuing a BSc in Information Technology at Kirinyaga University, expected to graduate in October 2028. I have hands-on experience in frontend development, particularly in creating [...]
+I’m currently pursuing a BSc in Information Technology at Kirinyaga University, expected to graduate in October 2028. I have hands-on experience in frontend development.
 
 ---
 
